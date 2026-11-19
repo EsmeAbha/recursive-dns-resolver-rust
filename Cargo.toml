@@ -1,0 +1,18 @@
+[package]
+name = "dns-resolver-rs"
+version = "0.1.0"
+edition = "2021"
+description = "A recursive DNS resolver written from scratch: RFC 1035 wire format, iterative resolution from the root, TCP fallback, spoofing defences, TTL and negative caching."
+license = "MIT"
+
+[lib]
+name = "dnsr"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dnsr"
+path = "src/main.rs"
+
+[dependencies]
+# OS randomness for query IDs and source ports. The only dependency.
+getrandom = "0.2"
