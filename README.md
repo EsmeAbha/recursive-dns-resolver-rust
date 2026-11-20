@@ -1,4 +1,4 @@
-# dns-resolver-rs
+# recursive-dns-resolver-rust
 
 **A recursive DNS resolver written from scratch in Rust: it starts at the root servers, follows referrals down to the answer, and refuses forged replies.** No DNS libraries. The packet encoder and decoder, the resolution algorithm, the cache and the transport are all in this repo, on top of the Rust standard library. The one dependency is `getrandom`, for query IDs and source ports.
 
